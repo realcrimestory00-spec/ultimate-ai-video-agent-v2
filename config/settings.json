@@ -1,0 +1,32 @@
+{
+"project_name": "Ultimate AI Video Agent",
+"version": "2.0.0",
+"default_country": null,
+"default_language": null,
+"default_accent": null,
+"default_visual_style": null,
+"video": {
+"aspect_ratios": ["9:16", "16:9"],
+"short_durations": [30, 45, 60, 90],
+"long_durations_minutes": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+"custom_duration_enabled": true
+},
+"production_modes": [
+"automatic_viral_research",
+"reference_video_analysis"
+],
+"quality": {
+"target_resolution": "1080p",
+"preferred_frame_rate": 30,
+"high_quality_export": true
+},
+"budget": {
+"default_mode": "free_only",
+"require_approval_for_paid_services": true
+},
+"generation": {
+"maintain_character_consistency": true,
+"maintain_visual_style_consistency": true,
+"require_user_visual_style_selection": true
+}
+}
