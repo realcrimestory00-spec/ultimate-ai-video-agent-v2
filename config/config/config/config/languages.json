@@ -1,0 +1,151 @@
+{
+"languages": [
+{
+"code": "hi",
+"name": "Hindi",
+"native_name": "हिन्दी",
+"default_accent": "Standard Indian Hindi",
+"supported": true
+},
+{
+"code": "hi-Latn",
+"name": "Hinglish",
+"native_name": "Hinglish",
+"default_accent": "Indian conversational",
+"supported": true
+},
+{
+"code": "en-IN",
+"name": "Indian English",
+"native_name": "Indian English",
+"default_accent": "Indian English",
+"supported": true
+},
+{
+"code": "en-US",
+"name": "American English",
+"native_name": "American English",
+"default_accent": "General American",
+"supported": true
+},
+{
+"code": "en-GB",
+"name": "British English",
+"native_name": "British English",
+"default_accent": "Standard British English",
+"supported": true
+},
+{
+"code": "en-AU",
+"name": "Australian English",
+"native_name": "Australian English",
+"default_accent": "General Australian",
+"supported": true
+},
+{
+"code": "en-CA",
+"name": "Canadian English",
+"native_name": "Canadian English",
+"default_accent": "Canadian English",
+"supported": true
+},
+{
+"code": "de",
+"name": "German",
+"native_name": "Deutsch",
+"default_accent": "Standard German",
+"supported": true
+},
+{
+"code": "fr",
+"name": "French",
+"native_name": "Français",
+"default_accent": "Standard French",
+"supported": true
+},
+{
+"code": "es",
+"name": "Spanish",
+"native_name": "Español",
+"default_accent": "Castilian Spanish",
+"supported": true
+},
+{
+"code": "it",
+"name": "Italian",
+"native_name": "Italiano",
+"default_accent": "Standard Italian",
+"supported": true
+},
+{
+"code": "pt",
+"name": "Portuguese",
+"native_name": "Português",
+"default_accent": "Brazilian Portuguese",
+"supported": true
+},
+{
+"code": "ja",
+"name": "Japanese",
+"native_name": "日本語",
+"default_accent": "Standard Japanese",
+"supported": true
+},
+{
+"code": "ko",
+"name": "Korean",
+"native_name": "한국어",
+"default_accent": "Standard Korean",
+"supported": true
+},
+{
+"code": "ar",
+"name": "Arabic",
+"native_name": "العربية",
+"default_accent": "Modern Standard Arabic",
+"supported": true
+},
+{
+"code": "nl",
+"name": "Dutch",
+"native_name": "Nederlands",
+"default_accent": "Standard Dutch",
+"supported": true
+},
+{
+"code": "sv",
+"name": "Swedish",
+"native_name": "Svenska",
+"default_accent": "Standard Swedish",
+"supported": true
+},
+{
+"code": "no",
+"name": "Norwegian",
+"native_name": "Norsk",
+"default_accent": "Standard Norwegian",
+"supported": true
+},
+{
+"code": "da",
+"name": "Danish",
+"native_name": "Dansk",
+"default_accent": "Standard Danish",
+"supported": true
+},
+{
+"code": "custom",
+"name": "Custom Language",
+"native_name": "User Defined",
+"default_accent": "User selected",
+"supported": true
+}
+],
+"rules": {
+"language_and_accent_are_independent": true,
+"preserve_selected_language": true,
+"use_natural_local_vocabulary": true,
+"avoid_unrequested_language_mixing": true,
+"allow_custom_language": true
+}
+}
