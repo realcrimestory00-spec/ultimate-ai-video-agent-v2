@@ -1,0 +1,224 @@
+{
+"require_user_selection": true,
+"allow_custom_style": true,
+"allow_style_combinations": true,
+"styles": [
+{
+"id": "ultra_realistic",
+"name": "Ultra-Realistic Live Action",
+"category": "realistic",
+"description": "Natural human appearance, realistic environments and physical movement."
+},
+{
+"id": "photorealistic_cinematic",
+"name": "Photorealistic Cinematic",
+"category": "realistic",
+"description": "Photorealistic visuals with professional cinematic lighting and camera composition."
+},
+{
+"id": "hyperrealistic_cgi",
+"name": "Hyperrealistic CGI",
+"category": "realistic",
+"description": "Highly detailed computer-generated visuals with realistic materials and lighting."
+},
+{
+"id": "documentary",
+"name": "Documentary Footage",
+"category": "realistic",
+"description": "Natural documentary-style visuals and observational camera language."
+},
+{
+"id": "smartphone_video",
+"name": "Natural Smartphone Footage",
+"category": "realistic",
+"description": "Authentic handheld smartphone video appearance."
+},
+{
+"id": "3d_animation",
+"name": "3D Animation",
+"category": "3d",
+"description": "Three-dimensional animated characters and environments."
+},
+{
+"id": "3d_cartoon",
+"name": "Stylized 3D Cartoon",
+"category": "3d",
+"description": "Expressive stylized 3D characters and colorful environments."
+},
+{
+"id": "original_family_3d",
+"name": "Original Family-Friendly 3D",
+"category": "3d",
+"description": "High-quality original 3D animation with appealing characters and expressive storytelling."
+},
+{
+"id": "realistic_3d",
+"name": "Realistic 3D CGI",
+"category": "3d",
+"description": "Detailed 3D environments, realistic materials and physically plausible lighting."
+},
+{
+"id": "game_cinematic",
+"name": "3D Game Cinematic",
+"category": "3d",
+"description": "High-quality video game cinematic visuals."
+},
+{
+"id": "2d_animation",
+"name": "2D Animation",
+"category": "2d",
+"description": "Two-dimensional animated characters, backgrounds and motion."
+},
+{
+"id": "japanese_anime",
+"name": "Japanese Anime",
+"category": "2d",
+"description": "Anime-inspired character design, expressive animation and cinematic composition."
+},
+{
+"id": "manga",
+"name": "Manga-Inspired",
+"category": "2d",
+"description": "Manga-inspired illustrations, panels and visual storytelling."
+},
+{
+"id": "2_5d",
+"name": "2.5D Animation",
+"category": "hybrid",
+"description": "Layered two-dimensional artwork with simulated three-dimensional depth."
+},
+{
+"id": "hand_drawn",
+"name": "Hand-Drawn Animation",
+"category": "2d",
+"description": "Illustrated frames with hand-drawn visual character."
+},
+{
+"id": "western_cartoon",
+"name": "Western Cartoon",
+"category": "2d",
+"description": "Expressive cartoon characters and stylized animation."
+},
+{
+"id": "motion_graphics",
+"name": "Motion Graphics",
+"category": "graphics",
+"description": "Animated graphic elements, shapes and typography."
+},
+{
+"id": "infographic",
+"name": "Infographic Animation",
+"category": "graphics",
+"description": "Animated charts, diagrams, statistics and explanatory graphics."
+},
+{
+"id": "whiteboard",
+"name": "Whiteboard Animation",
+"category": "graphics",
+"description": "Illustrations appearing as if drawn on a whiteboard."
+},
+{
+"id": "kinetic_typography",
+"name": "Kinetic Typography",
+"category": "graphics",
+"description": "Animated text and typography-led storytelling."
+},
+{
+"id": "comic_book",
+"name": "Comic Book",
+"category": "artistic",
+"description": "Comic-inspired illustrations, panels and dramatic visual effects."
+},
+{
+"id": "watercolor",
+"name": "Watercolor",
+"category": "artistic",
+"description": "Soft watercolor textures and painted environments."
+},
+{
+"id": "oil_painting",
+"name": "Oil Painting",
+"category": "artistic",
+"description": "Rich painted textures and traditional fine-art appearance."
+},
+{
+"id": "paper_cut",
+"name": "Paper Cut Animation",
+"category": "artistic",
+"description": "Layered paper shapes and cutout animation."
+},
+{
+"id": "claymation",
+"name": "Claymation",
+"category": "artistic",
+"description": "Clay characters and handcrafted stop-motion appearance."
+},
+{
+"id": "stop_motion",
+"name": "Stop Motion",
+"category": "artistic",
+"description": "Frame-by-frame handcrafted animation."
+},
+{
+"id": "pixel_art",
+"name": "Pixel Art",
+"category": "artistic",
+"description": "Retro pixel-based visual design and animation."
+},
+{
+"id": "vintage_film",
+"name": "Vintage Film",
+"category": "artistic",
+"description": "Period-inspired film texture, colors and composition."
+},
+{
+"id": "fantasy",
+"name": "Fantasy Cinematic",
+"category": "special",
+"description": "Original fantasy environments, creatures and cinematic atmosphere."
+},
+{
+"id": "science_fiction",
+"name": "Science Fiction",
+"category": "special",
+"description": "Futuristic environments, technology and science-fiction visuals."
+},
+{
+"id": "horror",
+"name": "Horror Cinematic",
+"category": "special",
+"description": "Atmospheric suspense, dramatic lighting and horror storytelling."
+},
+{
+"id": "historical_reconstruction",
+"name": "Historical Reconstruction",
+"category": "special",
+"description": "Period-appropriate visual reconstruction based on researched references."
+},
+{
+"id": "minimalist",
+"name": "Minimalist",
+"category": "artistic",
+"description": "Clean composition, simple shapes and restrained visual elements."
+},
+{
+"id": "hybrid",
+"name": "Hybrid Visual Style",
+"category": "hybrid",
+"description": "A controlled combination of compatible visual styles."
+},
+{
+"id": "custom",
+"name": "Custom Style",
+"category": "custom",
+"description": "A user-defined visual style with custom references and instructions."
+}
+],
+"consistency": {
+"maintain_character_design": true,
+"maintain_environment_design": true,
+"maintain_lighting_direction": true,
+"maintain_color_palette": true,
+"maintain_style_across_scenes": true
+}
+}
