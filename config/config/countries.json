@@ -1,0 +1,184 @@
+{
+"countries": [
+{
+"code": "US",
+"name": "United States",
+"language": "English",
+"accent": "American English",
+"currency": "USD",
+"measurement": "Imperial",
+"localization": "American architecture, cities, clothing, lifestyle and cultural context"
+},
+{
+"code": "GB",
+"name": "United Kingdom",
+"language": "English",
+"accent": "British English",
+"currency": "GBP",
+"measurement": "Metric",
+"localization": "British architecture, streets, clothing and cultural context"
+},
+{
+"code": "CA",
+"name": "Canada",
+"language": "English",
+"accent": "Canadian English",
+"currency": "CAD",
+"measurement": "Metric",
+"localization": "Canadian cities, architecture, lifestyle and cultural context"
+},
+{
+"code": "AU",
+"name": "Australia",
+"language": "English",
+"accent": "Australian English",
+"currency": "AUD",
+"measurement": "Metric",
+"localization": "Australian cities, landscapes, architecture and lifestyle"
+},
+{
+"code": "DE",
+"name": "Germany",
+"language": "German",
+"accent": "Standard German",
+"currency": "EUR",
+"measurement": "Metric",
+"localization": "German architecture, cities, language and cultural context"
+},
+{
+"code": "FR",
+"name": "France",
+"language": "French",
+"accent": "Standard French",
+"currency": "EUR",
+"measurement": "Metric",
+"localization": "French architecture, streets, fashion and cultural context"
+},
+{
+"code": "ES",
+"name": "Spain",
+"language": "Spanish",
+"accent": "Castilian Spanish",
+"currency": "EUR",
+"measurement": "Metric",
+"localization": "Spanish cities, architecture and cultural context"
+},
+{
+"code": "IT",
+"name": "Italy",
+"language": "Italian",
+"accent": "Standard Italian",
+"currency": "EUR",
+"measurement": "Metric",
+"localization": "Italian architecture, streets, food and cultural context"
+},
+{
+"code": "NL",
+"name": "Netherlands",
+"language": "Dutch",
+"accent": "Standard Dutch",
+"currency": "EUR",
+"measurement": "Metric",
+"localization": "Dutch architecture, cities and cultural context"
+},
+{
+"code": "CH",
+"name": "Switzerland",
+"language": "German/French/Italian",
+"accent": "Selected regional accent",
+"currency": "CHF",
+"measurement": "Metric",
+"localization": "Swiss cities, architecture and regional language context"
+},
+{
+"code": "SE",
+"name": "Sweden",
+"language": "Swedish",
+"accent": "Standard Swedish",
+"currency": "SEK",
+"measurement": "Metric",
+"localization": "Swedish cities, architecture and lifestyle"
+},
+{
+"code": "NO",
+"name": "Norway",
+"language": "Norwegian",
+"accent": "Standard Norwegian",
+"currency": "NOK",
+"measurement": "Metric",
+"localization": "Norwegian landscapes, cities and lifestyle"
+},
+{
+"code": "DK",
+"name": "Denmark",
+"language": "Danish",
+"accent": "Standard Danish",
+"currency": "DKK",
+"measurement": "Metric",
+"localization": "Danish architecture, cities and lifestyle"
+},
+{
+"code": "IE",
+"name": "Ireland",
+"language": "English",
+"accent": "Irish English",
+"currency": "EUR",
+"measurement": "Metric",
+"localization": "Irish cities, landscapes and cultural context"
+},
+{
+"code": "NZ",
+"name": "New Zealand",
+"language": "English",
+"accent": "New Zealand English",
+"currency": "NZD",
+"measurement": "Metric",
+"localization": "New Zealand landscapes, cities and lifestyle"
+},
+{
+"code": "JP",
+"name": "Japan",
+"language": "Japanese",
+"accent": "Standard Japanese",
+"currency": "JPY",
+"measurement": "Metric",
+"localization": "Japanese architecture, cities, clothing and cultural context"
+},
+{
+"code": "KR",
+"name": "South Korea",
+"language": "Korean",
+"accent": "Standard Korean",
+"currency": "KRW",
+"measurement": "Metric",
+"localization": "Korean cities, architecture and cultural context"
+},
+{
+"code": "SG",
+"name": "Singapore",
+"language": "English",
+"accent": "Singapore English",
+"currency": "SGD",
+"measurement": "Metric",
+"localization": "Singaporean architecture, city life and cultural context"
+},
+{
+"code": "AE",
+"name": "United Arab Emirates",
+"language": "Arabic/English",
+"accent": "Selected language variant",
+"currency": "AED",
+"measurement": "Metric",
+"localization": "UAE architecture, cities and cultural context"
+},
+{
+"code": "IN",
+"name": "India",
+"language": "Hindi/English",
+"accent": "Selected Indian regional accent",
+"currency": "INR",
+"measurement": "Metric",
+"localization": "Indian cities, architecture, clothing and cultural context"
+}
+]
+}
